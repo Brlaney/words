@@ -8,6 +8,7 @@
     - [Phrases 📃](#phrases-)
     - [Mishaps ⚠️](#mishaps-️)
     - [Documentation](#documentation)
+    - [Story Player](#story-player)
 
 ---
 
@@ -131,5 +132,15 @@ No matter the mishap, click the link below to see the page containing all of the
 ### Documentation
 
 `Click the link`: [documentation](md/Documentation.md)
+
+---
+
+### Story Player
+
+Build a clickable story player that syncs the combined markdown to the Spanish MP3.
+
+- Build: `python tools/build_clickable_story.py`
+- Output: `story_player/story_001/build/index.html`
+- Duration probing: uses `ffprobe` if available, then `pydub`, then `mutagen` (lightweight fallback).
 
 ---

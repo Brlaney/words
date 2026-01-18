@@ -9,6 +9,7 @@ imageio-ffmpeg==0.5.1
 keyboard==0.13.5
 load-dotenv==0.1.0
 moviepy==1.0.3
+mutagen==1.47.0
 numpy==2.1.1
 pillow==10.4.0
 proglog==0.1.10
