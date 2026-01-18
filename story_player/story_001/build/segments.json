@@ -1,0 +1,536 @@
+{
+  "meta": {
+    "title": "James Talarico's Story about what got him to run for office",
+    "audio_path": "../source/story_spanish.mp3",
+    "duration_ms": 287184,
+    "pad_ms": 75,
+    "segment_count": 58,
+    "used_combined_section": true,
+    "alignment_used": false,
+    "generated_at": "2026-01-18T16:23:19.015570+00:00"
+  },
+  "segments": [
+    {
+      "id": "seg_0001",
+      "english": "I was a teacher on the west side of San Antonio—a beautiful, historic Mexican-American neighborhood.",
+      "spanish": "Yo era maestro en el lado oeste de San Antonio, un barrio mexicano-americano hermoso e histórico.",
+      "paragraph_index": 0,
+      "line_index": 118,
+      "start_ms": 0,
+      "end_ms": 6661
+    },
+    {
+      "id": "seg_0002",
+      "english": "It is also one of the poorest ZIP codes in the entire state of Texas.",
+      "spanish": "También es uno de los códigos postales más pobres de todo el estado de Texas.",
+      "paragraph_index": 1,
+      "line_index": 121,
+      "start_ms": 6736,
+      "end_ms": 12023
+    },
+    {
+      "id": "seg_0003",
+      "english": "Every day, I watched my students struggle against poverty and systems that were clearly designed to hold them back.",
+      "spanish": "Todos los días veía a mis estudiantes luchar contra la pobreza y contra sistemas claramente diseñados para frenarlos.",
+      "paragraph_index": 2,
+      "line_index": 124,
+      "start_ms": 12098,
+      "end_ms": 20132
+    },
+    {
+      "id": "seg_0004",
+      "english": "The school where I taught was severely underfunded.",
+      "spanish": "La escuela donde yo enseñaba tenía muy poco presupuesto.",
+      "paragraph_index": 3,
+      "line_index": 127,
+      "start_ms": 20207,
+      "end_ms": 24053
+    },
+    {
+      "id": "seg_0005",
+      "english": "I alone was responsible for 45 students in a classroom about the size of a room people record podcasts in.",
+      "spanish": "Yo solo era responsable de 45 estudiantes en un salón del tamaño de un cuarto donde se graban podcasts.",
+      "paragraph_index": 4,
+      "line_index": 130,
+      "start_ms": 24128,
+      "end_ms": 31200
+    },
+    {
+      "id": "seg_0006",
+      "english": "I had kids sitting on the air-conditioning units by the windows just to fit everyone inside.",
+      "spanish": "Tenía niños sentados sobre los aires acondicionados junto a las ventanas solo para que todos cupieran.",
+      "paragraph_index": 5,
+      "line_index": 133,
+      "start_ms": 31275,
+      "end_ms": 38279
+    },
+    {
+      "id": "seg_0007",
+      "english": "This was the 21st century, in the United States of America—and it made me furious.",
+      "spanish": "Esto pasaba en el siglo veintiuno, en los Estados Unidos de América, y me daba muchísima rabia.",
+      "paragraph_index": 6,
+      "line_index": 136,
+      "start_ms": 38354,
+      "end_ms": 44878
+    },
+    {
+      "id": "seg_0008",
+      "english": "During my first year teaching, I experienced something that happens far too often in under-resourced schools.",
+      "spanish": "Durante mi primer año como maestro, viví algo que pasa demasiado seguido en escuelas con pocos recursos.",
+      "paragraph_index": 7,
+      "line_index": 139,
+      "start_ms": 44953,
+      "end_ms": 52094
+    },
+    {
+      "id": "seg_0009",
+      "english": "Administrators frequently assign first-year teachers the students who need the most support.",
+      "spanish": "Los administradores muchas veces asignan a los maestros nuevos a los estudiantes que más apoyo necesitan.",
+      "paragraph_index": 8,
+      "line_index": 142,
+      "start_ms": 52169,
+      "end_ms": 59379
+    },
+    {
+      "id": "seg_0010",
+      "english": "The kids with the biggest struggles are placed in new teachers’ classrooms—almost like a hazing ritual.",
+      "spanish": "Los niños con más dificultades son puestos en las clases de maestros nuevos, casi como un rito de iniciación.",
+      "paragraph_index": 9,
+      "line_index": 145,
+      "start_ms": 59454,
+      "end_ms": 66939
+    },
+    {
+      "id": "seg_0011",
+      "english": "That year, I was told I would be receiving a student named Justin.",
+      "spanish": "Ese año me dijeron que iba a recibir a un estudiante llamado Justin.",
+      "paragraph_index": 10,
+      "line_index": 148,
+      "start_ms": 67014,
+      "end_ms": 71683
+    },
+    {
+      "id": "seg_0012",
+      "english": "The year before, Justin had been expelled from his previous school for bringing a knife to class and threatening to stab his teacher.",
+      "spanish": "El año anterior, Justin había sido expulsado de su escuela por llevar un cuchillo a clase y amenazar con apuñalar a su maestro.",
+      "paragraph_index": 11,
+      "line_index": 151,
+      "start_ms": 71758,
+      "end_ms": 80479
+    },
+    {
+      "id": "seg_0013",
+      "english": "I was a first-year teacher, and honestly, I was terrified.",
+      "spanish": "Yo era maestro de primer año y, sinceramente, estaba aterrorizado.",
+      "paragraph_index": 12,
+      "line_index": 154,
+      "start_ms": 80554,
+      "end_ms": 85086
+    },
+    {
+      "id": "seg_0014",
+      "english": "On the first day he showed up, though, one thing became immediately clear: Justin wasn’t a monster.",
+      "spanish": "El primer día que llegó, algo quedó claro de inmediato: Justin no era un monstruo.",
+      "paragraph_index": 13,
+      "line_index": 157,
+      "start_ms": 85161,
+      "end_ms": 90792
+    },
+    {
+      "id": "seg_0015",
+      "english": "He was an 11-year-old boy.",
+      "spanish": "Era un niño de once años.",
+      "paragraph_index": 14,
+      "line_index": 160,
+      "start_ms": 90867,
+      "end_ms": 92583
+    },
+    {
+      "id": "seg_0016",
+      "english": "I pulled him aside, introduced myself, welcomed him to my class, and told him I wanted to get to know him better.",
+      "spanish": "Lo llevé a un lado, me presenté, le di la bienvenida a mi clase y le dije que quería conocerlo mejor.",
+      "paragraph_index": 15,
+      "line_index": 163,
+      "start_ms": 92658,
+      "end_ms": 99594
+    },
+    {
+      "id": "seg_0017",
+      "english": "Slowly, he began to open up.",
+      "spanish": "Poco a poco empezó a abrirse.",
+      "paragraph_index": 16,
+      "line_index": 166,
+      "start_ms": 99669,
+      "end_ms": 101660
+    },
+    {
+      "id": "seg_0018",
+      "english": "He raised his hand more.",
+      "spanish": "Levantaba más la mano.",
+      "paragraph_index": 17,
+      "line_index": 169,
+      "start_ms": 101735,
+      "end_ms": 103246
+    },
+    {
+      "id": "seg_0019",
+      "english": "His answers were quick and sharp—he was genuinely smart.",
+      "spanish": "Sus respuestas eran rápidas y precisas, era realmente inteligente.",
+      "paragraph_index": 18,
+      "line_index": 172,
+      "start_ms": 103321,
+      "end_ms": 107853
+    },
+    {
+      "id": "seg_0020",
+      "english": "He had a great smile and a big personality, and he was incredibly popular with the girls in class.",
+      "spanish": "Tenía una gran sonrisa, mucha personalidad, y era muy popular con las niñas del salón.",
+      "paragraph_index": 19,
+      "line_index": 175,
+      "start_ms": 107928,
+      "end_ms": 113833
+    },
+    {
+      "id": "seg_0021",
+      "english": "I started inviting him to sit with me and other students at lunch.",
+      "spanish": "Empecé a invitarlo a sentarse conmigo y con otros estudiantes en el almuerzo.",
+      "paragraph_index": 20,
+      "line_index": 178,
+      "start_ms": 113908,
+      "end_ms": 119196
+    },
+    {
+      "id": "seg_0022",
+      "english": "He was doing better socially, building real connections with his peers.",
+      "spanish": "Le iba mejor socialmente y estaba formando conexiones reales con sus compañeros.",
+      "paragraph_index": 21,
+      "line_index": 181,
+      "start_ms": 119271,
+      "end_ms": 124764
+    },
+    {
+      "id": "seg_0023",
+      "english": "Over time, I learned more about his background.",
+      "spanish": "Con el tiempo, aprendí más sobre su historia.",
+      "paragraph_index": 22,
+      "line_index": 184,
+      "start_ms": 124839,
+      "end_ms": 127929
+    },
+    {
+      "id": "seg_0024",
+      "english": "Justin had never had a consistent father figure or positive male role model in his life.",
+      "spanish": "Justin nunca había tenido una figura paterna constante ni un modelo masculino positivo en su vida.",
+      "paragraph_index": 23,
+      "line_index": 187,
+      "start_ms": 128004,
+      "end_ms": 134733
+    },
+    {
+      "id": "seg_0025",
+      "english": "As the semester came to an end, right before winter break, Justin brought me a wrapped gift.",
+      "spanish": "Cuando el semestre estaba por terminar, justo antes de las vacaciones de invierno, Justin me trajo un regalo envuelto.",
+      "paragraph_index": 24,
+      "line_index": 190,
+      "start_ms": 134808,
+      "end_ms": 142911
+    },
+    {
+      "id": "seg_0026",
+      "english": "The wrapping was terrible.",
+      "spanish": "El envoltorio era terrible.",
+      "paragraph_index": 25,
+      "line_index": 193,
+      "start_ms": 142986,
+      "end_ms": 144840
+    },
+    {
+      "id": "seg_0027",
+      "english": "But when I opened it, inside was a small Christmas snow globe he had bought himself at a nearby dollar store.",
+      "spanish": "Pero cuando lo abrí, adentro había una pequeña bola de nieve navideña que él mismo había comprado en una tienda de un dólar cercana.",
+      "paragraph_index": 26,
+      "line_index": 196,
+      "start_ms": 144915,
+      "end_ms": 153979
+    },
+    {
+      "id": "seg_0028",
+      "english": "He paid for it, wrapped it himself, and brought it just for me.",
+      "spanish": "Él lo pagó, lo envolvió y lo trajo solo para mí.",
+      "paragraph_index": 27,
+      "line_index": 199,
+      "start_ms": 154054,
+      "end_ms": 157350
+    },
+    {
+      "id": "seg_0029",
+      "english": "This was the same kid who, the year before, had threatened to stab his teacher.",
+      "spanish": "Era el mismo niño que el año anterior había amenazado con apuñalar a su maestro.",
+      "paragraph_index": 28,
+      "line_index": 202,
+      "start_ms": 157425,
+      "end_ms": 162919
+    },
+    {
+      "id": "seg_0030",
+      "english": "A few months later, he was bringing a hand-wrapped gift to his teacher.",
+      "spanish": "Unos meses después, estaba trayendo un regalo envuelto a mano a su maestro.",
+      "paragraph_index": 29,
+      "line_index": 205,
+      "start_ms": 162994,
+      "end_ms": 168144
+    },
+    {
+      "id": "seg_0031",
+      "english": "I felt on top of the world.",
+      "spanish": "Me sentía en la cima del mundo.",
+      "paragraph_index": 30,
+      "line_index": 208,
+      "start_ms": 168219,
+      "end_ms": 170347
+    },
+    {
+      "id": "seg_0032",
+      "english": "Like someone was going to turn this into a movie, right?",
+      "spanish": "Como si alguien fuera a convertir esto en una película, ¿no?",
+      "paragraph_index": 31,
+      "line_index": 211,
+      "start_ms": 170422,
+      "end_ms": 174542
+    },
+    {
+      "id": "seg_0033",
+      "english": "Then winter break ended.",
+      "spanish": "Luego terminaron las vacaciones de invierno.",
+      "paragraph_index": 32,
+      "line_index": 214,
+      "start_ms": 174617,
+      "end_ms": 177639
+    },
+    {
+      "id": "seg_0034",
+      "english": "One afternoon, later in the day, I heard yelling in the hallway.",
+      "spanish": "Una tarde, más tarde en el día, escuché gritos en el pasillo.",
+      "paragraph_index": 33,
+      "line_index": 217,
+      "start_ms": 177714,
+      "end_ms": 181902
+    },
+    {
+      "id": "seg_0035",
+      "english": "I stepped out to see what was happening.",
+      "spanish": "Salí para ver qué estaba pasando.",
+      "paragraph_index": 34,
+      "line_index": 220,
+      "start_ms": 181977,
+      "end_ms": 184243
+    },
+    {
+      "id": "seg_0036",
+      "english": "I saw two teachers restraining Justin and dragging him out of the school as he kicked and screamed.",
+      "spanish": "Vi a dos maestros sujetando a Justin y sacándolo de la escuela mientras pateaba y gritaba.",
+      "paragraph_index": 35,
+      "line_index": 223,
+      "start_ms": 184318,
+      "end_ms": 190499
+    },
+    {
+      "id": "seg_0037",
+      "english": "Justin had gotten into a fight in another class.",
+      "spanish": "Justin se había peleado en otra clase.",
+      "paragraph_index": 36,
+      "line_index": 226,
+      "start_ms": 190574,
+      "end_ms": 193183
+    },
+    {
+      "id": "seg_0038",
+      "english": "It was the final disciplinary mark on his record.",
+      "spanish": "Era la última falta disciplinaria en su historial.",
+      "paragraph_index": 37,
+      "line_index": 229,
+      "start_ms": 193258,
+      "end_ms": 196691
+    },
+    {
+      "id": "seg_0039",
+      "english": "He was being removed from the school again.",
+      "spanish": "Lo estaban sacando de la escuela otra vez.",
+      "paragraph_index": 38,
+      "line_index": 232,
+      "start_ms": 196766,
+      "end_ms": 199650
+    },
+    {
+      "id": "seg_0040",
+      "english": "I started digging to understand what really happened.",
+      "spanish": "Empecé a investigar para entender qué había pasado realmente.",
+      "paragraph_index": 39,
+      "line_index": 235,
+      "start_ms": 199725,
+      "end_ms": 203914
+    },
+    {
+      "id": "seg_0041",
+      "english": "I learned that after Justin threatened his previous teacher, he had been placed in therapy.",
+      "spanish": "Aprendí que después de que Justin amenazó a su maestro anterior, fue enviado a terapia.",
+      "paragraph_index": 40,
+      "line_index": 238,
+      "start_ms": 203989,
+      "end_ms": 209963
+    },
+    {
+      "id": "seg_0042",
+      "english": "Those sessions were working.",
+      "spanish": "Esas sesiones estaban funcionando.",
+      "paragraph_index": 41,
+      "line_index": 241,
+      "start_ms": 210038,
+      "end_ms": 212373
+    },
+    {
+      "id": "seg_0043",
+      "english": "Justin had been abandoned by his mother at a very young age.",
+      "spanish": "Justin había sido abandonado por su madre a una edad muy temprana.",
+      "paragraph_index": 42,
+      "line_index": 244,
+      "start_ms": 212448,
+      "end_ms": 216980
+    },
+    {
+      "id": "seg_0044",
+      "english": "He had grown up surrounded by trauma and violence.",
+      "spanish": "Había crecido rodeado de trauma y violencia.",
+      "paragraph_index": 43,
+      "line_index": 247,
+      "start_ms": 217055,
+      "end_ms": 220076
+    },
+    {
+      "id": "seg_0045",
+      "english": "At ten years old, he was finally opening up to someone for the first time.",
+      "spanish": "A los diez años, por fin se estaba abriendo con alguien por primera vez.",
+      "paragraph_index": 44,
+      "line_index": 250,
+      "start_ms": 220151,
+      "end_ms": 225095
+    },
+    {
+      "id": "seg_0046",
+      "english": "That person was his therapist.",
+      "spanish": "Esa persona era su terapeuta.",
+      "paragraph_index": 45,
+      "line_index": 253,
+      "start_ms": 225170,
+      "end_ms": 227162
+    },
+    {
+      "id": "seg_0047",
+      "english": "Then he got a teacher he trusted.",
+      "spanish": "Luego tuvo un maestro en quien confiaba.",
+      "paragraph_index": 46,
+      "line_index": 256,
+      "start_ms": 227237,
+      "end_ms": 229983
+    },
+    {
+      "id": "seg_0048",
+      "english": "A teacher who believed in him.",
+      "spanish": "Un maestro que creía en él.",
+      "paragraph_index": 47,
+      "line_index": 259,
+      "start_ms": 230058,
+      "end_ms": 231912
+    },
+    {
+      "id": "seg_0049",
+      "english": "That was all it took for his life to start improving.",
+      "spanish": "Eso fue todo lo que necesitó para que su vida empezara a mejorar.",
+      "paragraph_index": 48,
+      "line_index": 262,
+      "start_ms": 231987,
+      "end_ms": 236451
+    },
+    {
+      "id": "seg_0050",
+      "english": "But after winter break, due to budget cuts passed by the legislature, the district eliminated the therapist position entirely.",
+      "spanish": "Pero después de las vacaciones de invierno, por recortes presupuestarios aprobados por la legislatura, el distrito eliminó por completo el puesto del terapeuta.",
+      "paragraph_index": 49,
+      "line_index": 265,
+      "start_ms": 236526,
+      "end_ms": 247512
+    },
+    {
+      "id": "seg_0051",
+      "english": "Justin’s lifeline disappeared overnight.",
+      "spanish": "La tabla de salvación de Justin desapareció de un día para otro.",
+      "paragraph_index": 50,
+      "line_index": 268,
+      "start_ms": 247587,
+      "end_ms": 251982
+    },
+    {
+      "id": "seg_0052",
+      "english": "Everyone had abandoned him.",
+      "spanish": "Todos lo habían abandonado.",
+      "paragraph_index": 51,
+      "line_index": 271,
+      "start_ms": 252057,
+      "end_ms": 253911
+    },
+    {
+      "id": "seg_0053",
+      "english": "His mother, and now the adults he was finally learning to trust again.",
+      "spanish": "Su madre, y ahora los adultos en los que por fin estaba aprendiendo a confiar otra vez.",
+      "paragraph_index": 52,
+      "line_index": 274,
+      "start_ms": 253986,
+      "end_ms": 259960
+    },
+    {
+      "id": "seg_0054",
+      "english": "That experience radicalized me.",
+      "spanish": "Esa experiencia me radicalizó.",
+      "paragraph_index": 53,
+      "line_index": 277,
+      "start_ms": 260035,
+      "end_ms": 262095
+    },
+    {
+      "id": "seg_0055",
+      "english": "People at the state capitol had cut five billion dollars from public education budgets.",
+      "spanish": "Las personas en el capitolio estatal habían recortado cinco mil millones de dólares del presupuesto de educación pública.",
+      "paragraph_index": 54,
+      "line_index": 280,
+      "start_ms": 262170,
+      "end_ms": 270479
+    },
+    {
+      "id": "seg_0056",
+      "english": "I don’t know what political math justified it.",
+      "spanish": "No sé qué cálculos políticos lo justificaron.",
+      "paragraph_index": 55,
+      "line_index": 283,
+      "start_ms": 270554,
+      "end_ms": 273644
+    },
+    {
+      "id": "seg_0057",
+      "english": "But I saw, firsthand, how those decisions destroyed a child’s stability.",
+      "spanish": "Pero vi con mis propios ojos cómo esas decisiones destruyeron la estabilidad de un niño.",
+      "paragraph_index": 56,
+      "line_index": 286,
+      "start_ms": 273719,
+      "end_ms": 279762
+    },
+    {
+      "id": "seg_0058",
+      "english": "And how policy choices made in distant buildings can permanently damage real human lives.",
+      "spanish": "Y cómo decisiones políticas tomadas en edificios lejanos pueden dañar permanentemente vidas humanas reales.",
+      "paragraph_index": 57,
+      "line_index": 289,
+      "start_ms": 279837,
+      "end_ms": 287184
+    }
+  ]
+}
